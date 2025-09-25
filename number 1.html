@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+
+<head>
+
+<style>
+  #container {
+    width: 250px;
+    height: 125px;
+    margin:  auto;
+    padding: 15px;
+    background: rgb(222, 222, 222); 
+    color: rgb(0, 0, 0);          
+    text-align: center;
+  
+  }
+  #darkmodebtn {
+    margin:  auto;
+    background-color: rgb(64, 160, 99);
+    border-radius: 4px;
+    color: rgb(222, 222, 222);
+    padding: 10px 20px; 
+    border: none;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<div id="container"> container</div>
+<button id="darkmodebtn"> press to on  Dark Mode</button>
+
+<script>
+  const container = document.getElementById('container');
+  let darkMode = false;
+
+  document.getElementById('darkmodebtn').onclick = function() {
+    darkMode = !darkMode; 
+    if(darkMode) {
+      container.style.background = 'rgb(0, 0, 0)';
+      container.style.color = 'rgb(222, 222, 222)';
+    } else {
+      container.style.background = 'rgb(222, 222, 222)';
+      container.style.color = 'rgb(0, 0, 0)';
+    }
+  }
+</script>
+
+</body>
+
+</html>
